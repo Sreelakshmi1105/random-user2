@@ -1,0 +1,28 @@
+<div class="container mt-5">
+  <h2 class="text-center fw-bold mb-4">Random User</h2>
+
+  <div class="row justify-content-center">
+    @for (item of users; track $index) {
+      <div class="col-md-4 d-flex justify-content-center">
+        <div class="card shadow-lg border-0 rounded-4" style="width: 18rem;">
+          <img
+            src="{{ item.picture.large }}"
+            class="card-img-top rounded-top-4"
+            alt="User"
+          />
+
+          <div class="card-body text-center">
+            <h5 class="card-title fw-bold">
+              {{ item.name.first }}
+            </h5>
+          
+
+        <button class="btn btn-dark w-100 rounded-pill" (click)="getUser()">
+  Get User
+</button>
+          </div>
+        </div>
+      </div>
+    }
+  </div>
+</div>
